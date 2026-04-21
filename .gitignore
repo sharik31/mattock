@@ -1,0 +1,26 @@
+# Confidential rulebooks — watermarked PDFs, not for public repos
+*.pdf
+
+# Local harness script — contains reviewer-specific absolute paths
+validation.sh
+
+# macOS filesystem metadata
+.DS_Store
+
+# Rust build artifacts (Cargo writes these when the Golden Patch is added)
+target/
+**/*.rs.bk
+
+# IDE metadata
+.vscode/
+.idea/
+
+# Generated validation outputs
+before_stdout.txt
+before_stderr.txt
+before.json
+after_stdout.txt
+after_stderr.txt
+after.json
+fail_to_pass.json
+pass_to_pass.json
